@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães (BrunoxDev)** — criado em 25/12/2026.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães (BrunoxDev)**.
 > Skill: **C++** · Nível: **básico**
 
 ## O que é
@@ -18,6 +18,10 @@ Classes com array interno e índices de topo/início/fim; operações push/pop e
 
 Compile: `g++ -std=c++17 main.cpp -o pilha-fila && ./pilha-fila`.
 
-## O que demonstra
+## Habilidades desenvolvidas
 
-Estruturas de dados clássicas, classes e encapsulamento em C++.
+Neste projeto, desenvolvi e pratiquei:
+
+- Estruturas de dados pilha e fila do zero
+- Alocação e ponteiros em C++
+- Operações push/pop e enqueue/dequeue
